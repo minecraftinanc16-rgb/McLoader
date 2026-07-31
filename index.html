@@ -1,1 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>McLoader</title>
 
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #101214;
+            color: white;
+        }
+
+        header {
+            padding: 25px 8%;
+            background: #181b1f;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 30px;
+        }
+
+        .green {
+            color: #59c76f;
+        }
+
+        .hero {
+            min-height: 600px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .hero h2 {
+            font-size: 55px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            max-width: 750px;
+            color: #b9bec5;
+            font-size: 19px;
+            line-height: 1.6;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 35px;
+            padding: 15px 30px;
+            background: #59c76f;
+            color: #101214;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .features {
+            padding: 70px 8%;
+            background: #181b1f;
+        }
+
+        .features h2 {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 40px;
+        }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .card {
+            width: 300px;
+            background: #22262b;
+            padding: 30px;
+            border-radius: 12px;
+        }
+
+        .card h3 {
+            color: #59c76f;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #b9bec5;
+            line-height: 1.5;
+        }
+
+        footer {
+            text-align: center;
+            padding: 35px;
+            color: #777;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Mc<span class="green">Loader</span></h1>
+    <p>Minecraft Java Mod Manager</p>
+</header>
+
+<section class="hero">
+
+    <h2>
+        Minecraft Modding.<br>
+        <span class="green">Made Easier.</span>
+    </h2>
+
+    <p>
+        McLoader is a Minecraft Java profile and mod management application.
+        Create Minecraft profiles, discover compatible mods and manage
+        modded Minecraft installations from one application.
+    </p>
+
+    <a class="button"
+       href="https://github.com/minecraftfinanc16-rgb/McLoader">
+        View on GitHub
+    </a>
+
+</section>
+
+<section class="features">
+
+    <h2>Features</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Minecraft Profiles</h3>
+            <p>
+                Create separate profiles for different Minecraft versions.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>CurseForge Integration</h3>
+            <p>
+                Find compatible Minecraft Java mods using CurseForge.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Multiple Loaders</h3>
+            <p>
+                Support for Forge, Fabric, NeoForge and Quilt mods.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>VideoModMaker</h3>
+            <p>
+                Experimental AI-assisted tools for analyzing Minecraft
+                gameplay videos and recreating visible content.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    McLoader — Minecraft Java Mod Management Project
+</footer>
+
+</body>
+</html>
